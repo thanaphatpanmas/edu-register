@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+dist
+*.log
+*.md
+.git
+
+!public/fonts/
+!assets/fonts/

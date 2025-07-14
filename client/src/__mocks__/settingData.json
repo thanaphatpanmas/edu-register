@@ -1,0 +1,24 @@
+{
+  "round": {
+    "member": {
+      "start": "2021-01-01",
+      "end": "2021-12-31"
+    },
+    "general": {
+      "start": "2021-01-01",
+      "end": "2021-12-31"
+    }
+  },
+  "bookPrice": 100,
+  "promotionDiscount": [
+    {
+      "id": 1,
+      "discount": 10
+    },
+    {
+      "id": 2,
+      "discount": 20
+    }
+  ],
+  "QRPayment": "https://www.example.com/qr-payment"
+}

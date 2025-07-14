@@ -1,0 +1,15 @@
+version: '3.7'
+
+services:
+  prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: liff-kruly
+    ports:
+      - '4000:4000'
+    env_file:
+      - .env.production
+
+volumes:
+  node_modules:

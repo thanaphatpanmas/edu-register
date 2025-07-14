@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "teacher": "นายสมชาย ใจดี",
+    "course": "พื้นฐานพีชคณิต",
+    "code": "MM1",
+    "maxRegister": 30,
+    "day": "วันจันทร์",
+    "time": "13:00",
+    "isOnsite": false,
+    "isZoom": true,
+    "isVideo": true,
+    "onsite": { "students": [1] },
+    "zoom": { "students": [1] },
+    "video": { "students": [] }
+  },
+  {
+    "id": 2,
+    "teacher": "นายชนะ เอาตัวรอด",
+    "course": "พื้นฐานพีชคณิต",
+    "code": "MM1",
+    "maxRegister": 30,
+    "day": "วันจันทร์",
+    "time": "13:00",
+    "isOnsite": true,
+    "isZoom": true,
+    "isVideo": true,
+    "onsite": { "students": [1] },
+    "zoom": { "students": [1] },
+    "video": { "students": [] }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "line_id": "U1234567890",
+    "line_name": "John Doe",
+    "cart": [
+      {
+        "student": ["60d5f9b3fc13ae2f5c000001", "60d5f9b3fc13ae2f5c000002"],
+        "paymentImage": "https://example.com/payment.jpg",
+        "costBeforeDiscount": 5000,
+        "costAfterDiscount": 4500,
+        "discount": 500,
+        "numberOfCourse": 2,
+        "bookCost": 1000,
+        "totalAfterDiscount": 5500
+      },
+      {
+        "student": ["60d5f9b3fc13ae2f5c000003"],
+        "paymentImage": null,
+        "costBeforeDiscount": 3000,
+        "costAfterDiscount": 2700,
+        "discount": 300,
+        "numberOfCourse": 1,
+        "bookCost": 500,
+        "totalAfterDiscount": 3200
+      }
+    ],
+    "address": "123 Main St, Bangkok, Thailand",
+    "isOld": true,
+    "numberOfCourse": 3,
+    "discount": 800,
+    "totalCost": 7500,
+    "totalBookCost": 1500,
+    "orderStatus": "PENDING",
+    "isPaymentSuccess": false,
+    "addSendingCost": true
+  }
+]

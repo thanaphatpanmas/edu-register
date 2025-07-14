@@ -1,0 +1,15 @@
+version: '3.7'
+
+services:
+  prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: client-kruly
+    ports:
+      - '3000:3000'
+    env_file:
+      - .env.production
+
+volumes:
+  node_modules:
